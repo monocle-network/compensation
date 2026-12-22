@@ -32,6 +32,7 @@ These contributors interact directly with Monocle users and prospective communit
 * [Community Stewards](https://github.com/monocle-network/roles/issues/7)
 * [Support Contributors](https://github.com/monocle-network/roles/issues/5)
 * [Arbitrators](https://github.com/monocle-network/roles/issues/4)
+* [Mediators](https://github.com/monocle-network/roles/issues/14)
 
 ### 🖥️ Network-Facing Roles
 These contributors interact directly with the underlying infrastructure to keep the network stable and responsive.
@@ -61,6 +62,7 @@ Monocle uses flat-rate structures for our defined project roles.
 ### User-Facing Roles
 * **Community Stewards:** $500 USD per month *(minimum 10 hours of active support per week required)*.
 * **Support Contributors:** $400 USD per month *(minimum 10 hours of active support per week required)*.
+* **Mediators:** $500 USD per month.
 * **Arbitrators:** $1000 USD per month.
 
 ### Network-Facing Roles
